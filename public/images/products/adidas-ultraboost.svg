@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Обувь">
+  <rect width="640" height="420" fill="#f3f4f6"/>
+  <g fill="none" stroke="#9ca3af" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M92 286c34-8 62-25 83-52l46-60c8-11 22-16 35-13l76 15c13 3 22 15 21 28l-3 45c-1 14 9 26 22 29l112 24c31 7 52 34 52 66v14H92z"/>
+    <path d="M92 322h512"/>
+    <path d="M170 235l72 17M205 197l68 15M238 170l58 13"/>
+  </g>
+  <text x="320" y="390" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#6b7280">Чудо Обувь</text>
+</svg>
